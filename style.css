@@ -76,6 +76,15 @@ button {
 button:hover {
     background-color: #1d4ed8;
 }
+
+#bugMessage {
+    margin: 0;
+}
+
+#bugMessage:empty {
+    position: absolute;
+}
+
 /* Bug cards */
 .bug-card {
     border: 1px solid #ddd;
@@ -83,6 +92,7 @@ button:hover {
     padding: 15px;
     margin-bottom: 15px;
     background-color: #f8fafc;
+    overflow-wrap: anywhere;
 }
 
 .bug-card h3 {
@@ -167,9 +177,5 @@ button:hover {
     .edit-btn, .delete-btn {
         width: 100%;
         margin: 5px 0;
-    }
-
-    .bug-card {
-        overflow-wrap: anywhere;
     }
 }

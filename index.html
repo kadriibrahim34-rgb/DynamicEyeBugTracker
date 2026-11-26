@@ -38,18 +38,16 @@
                     <option>Closed</option>
                 </select>
 
-                <button type="submit">Add Bug</button>
+                <button type="submit" id="saveBug">Add Bug</button>
+                <button type="button" id="cancelEdit" hidden>Cancel Edit</button>
+                <p id="bugMessage" role="status"></p>
             </form>
         </section>
 
         <section>
             <h2>Bug Reports</h2>
-
-
             <div class="filters">
-
-                <select id="filterStatus">
-
+                <select id="filterStatus" aria-label="Filter by status">
                     <option value="All">All Statuses</option>
 
                     <option>Open</option>
@@ -59,10 +57,7 @@
                     <option>Closed</option>
 
                 </select>
-
-
-                <select id="filterSeverity">
-
+                <select id="filterSeverity" aria-label="Filter by severity">
                     <option value="All">All Severities</option>
 
                     <option>Low</option>
@@ -72,10 +67,7 @@
                     <option>High</option>
 
                 </select>
-
             </div>
-
-
             <div id="bugList"></div>
         </section>
     </main>
